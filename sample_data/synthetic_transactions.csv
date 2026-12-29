@@ -1,1 +1,7 @@
-
+transaction_id,transaction_date,area,property_type,price_aed,area_sqm
+SYN001,2025-01-10,Demo District A,Apartment,1250000,95
+SYN002,2025-01-20,Demo District A,Apartment,1320000,100
+SYN003,2025-02-02,Demo District B,Villa,3100000,260
+SYN004,2025-02-16,Demo District B,Villa,3400000,280
+SYN005,2025-03-05,Demo District A,Apartment,1420000,105
+SYN006,2025-03-22,Demo District C,Apartment,980000,78
