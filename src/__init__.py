@@ -1,1 +1,1 @@
-"""Dubai Real Estate Analytics Pipeline."""
+"""Dubai property analytics demo."""
